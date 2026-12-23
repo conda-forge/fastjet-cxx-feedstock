@@ -1,6 +1,6 @@
 context:
   name: "fastjet-cxx"
-  version: "3.5.3"
+  version: "3.6.0"
   win_cgal: ${{ "OFF" if win and arm64 else "ON" }}
 
 recipe:
@@ -11,7 +11,7 @@ recipe:
 
 source:
   url: https://gitlab.com/fastjet/fastjet/-/archive/fastjet-${{ version }}/fastjet-fastjet-${{ version }}.tar.gz
-  sha256: f0dd263da150b3a8cf7ecc5f60163b5aac32ef8c35c495d9f454fe6f40b77857
+  sha256: b0d5b60168fb4c9700cb9a2bc2e01d6f0326819a38b1d8492d8897c5a5d7faa1
   patches:
     - 0001-patch-for-python-extension-cross-compilation-on-cond.patch
     - 0003-fastjet-config-locate-installed-fastjet_cxx-for-pythonpath.patch
